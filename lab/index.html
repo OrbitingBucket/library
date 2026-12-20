@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Можно ли верить отчёту? · Нейросоюз</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#132a3c;--paper:#fff6dd;--red:#bd3724;--blue:#244e6b;--green:#006654;--hair:#d1c9b2}
+body{margin:0;background:#112536;color:var(--ink);font:17px/1.48 system-ui,sans-serif}
+main{width:min(980px,100%);margin:clamp(0px,3vw,34px) auto;background:var(--paper);box-shadow:0 12px 52px #0003}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header,footer{padding:15px clamp(18px,4vw,48px)}
+header{background:var(--red);color:var(--paper);font:800 14px/1.1 system-ui;letter-spacing:.13em;text-transform:uppercase}
+header strong{display:flex;align-items:center;gap:12px;font-size:19px;letter-spacing:.07em}
+article{padding:clamp(18px,4vw,48px)}
+.hero{display:grid;grid-template-columns:1fr 155px;gap:12px;align-items:center}
+h1,h2,p{margin:0}h1{font-size:clamp(30px,5.6vw,57px);font-weight:900;letter-spacing:-.05em;line-height:1.04}
+h1 span{color:var(--red)}.hero p{margin-top:16px;max-width:65ch}
+.gauge{width:100%;height:auto}.eyebrow{font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:26px 0 16px}
+button,input{font:inherit;cursor:pointer;accent-color:var(--red)}
+button{color:var(--ink);border:1.5px solid var(--ink);background:transparent;padding:12px 8px;line-height:1.2;font-size:15px;font-weight:650}
+button:hover{box-shadow:inset 0 0 0 2px var(--red)}
+:focus-visible{outline:3px solid #067bb8;outline-offset:3px}
+button[aria-pressed=true]{color:var(--paper);background:var(--ink)}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px);padding:16px 0 20px}
+label{font-weight:700;letter-spacing:-.02em}
+output{font:bold 23px/1.1 ui-monospace,monospace;white-space:nowrap}
+input{display:block;width:100%;margin:12px 0 0;min-height:26px}
+.scale{display:flex;justify-content:space-between;font:12px ui-monospace,monospace;color:#485962}
+.panel{padding:clamp(15px,3vw,25px);background:#fffaf0;border:1px solid var(--hair);border-left:7px solid var(--red)}
+.panel[data-state=ok]{border-left-color:var(--green)}
+h2{font-size:clamp(21px,3vw,28px);line-height:1.12;letter-spacing:-.035em}
+.panel p{margin:10px 0 0}
+code{font:600 14px/1.3 ui-monospace,monospace;background:var(--ink);padding:5px 8px;color:var(--paper)}
+.act{display:flex;align-items:center;gap:16px;margin-top:18px}
+.act button{background:var(--red);color:white;border-color:var(--red);padding:12px 18px;font-size:16px;flex-shrink:0}
+.act button:hover{background:#9e291c}.act p{font-size:14px}
+details{margin-top:24px;border-top:1px solid var(--hair);padding-top:16px}summary{cursor:pointer;font-weight:700}
+textarea{width:100%;min-height:175px;margin:12px 0 0;padding:12px;background:#fffaf0;border:1px solid #999;font:15px/1.42 system-ui;color:var(--ink)}
+footer{color:#f5ebd7;background:#1a374a;font-size:13px}footer span:last-child{text-align:right}
+@media(max-width:680px){
+ main{margin:0 auto}.hero{display:block}.gauge{display:none}header strong{font-size:14px}header{font-size:11px}
+ nav{grid-template-columns:1fr 1fr;margin-top:18px;gap:6px}button{font-size:14px}
+ .controls{grid-template-columns:1fr;gap:16px;padding-top:4px}body{font-size:16px}input{margin-top:4px}
+ .panel .row,.act{align-items:flex-start;flex-direction:column;gap:10px}.panel p{font-size:15px}
+ footer{font-size:12px}.act button{width:100%}output{font-size:20px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><strong><svg width="32" height="32" viewBox="0 0 36 36" aria-hidden="true" fill="currentColor"><path d="M5 24 11 7l19 8-7 15L11 7m-6 17 25-9M5 24l18 6" stroke="currentColor" fill="none" stroke-width="2"/><circle cx="5" cy="24" r="4"/><circle cx="11" cy="7" r="5"/><circle cx="30" cy="15" r="5"/><circle cx="23" cy="30" r="4"/></svg>Нейросоюз</strong><span>Опыт 01 / Мониторинг</span></header>
+<article>
+<div class="hero">
+<div><h1>Процессор загружен на <span>8%.</span> А когда это было?</h1>
+<p>Агент ищет свободную машину. Даже в свежий отчёт может попасть старое измерение. В этом опыте мы даём и отчёту, и измерению по <b>180 секунд</b> с момента их появления.</p></div>
+<svg class="gauge" viewBox="0 0 160 160" aria-hidden="true">
+<circle cx="80" cy="80" r="75" fill="#132a3c"/><circle cx="80" cy="80" r="62" fill="none" stroke="#fff6dd" stroke-dasharray="2 6.116" stroke-width="9"/>
+<path d="M80 80H29A51 51 0 0 1 80 29Z" fill="#bd3724"/>
+<path d="M77 80V45H83V80Z" fill="#fff6dd"/><path id="needle" d="M75 80L80 23 85 80Z" fill="#ffb951" transform="rotate(270 80 80)"/><circle cx="80" cy="80" r="8" fill="#fff6dd"/>
+</svg>
+</div>
+<nav aria-label="Четыре примера">
+<button data-report="172" data-sample="180" aria-pressed="true">А · На границе</button>
+<button data-report="173" data-sample="181" aria-pressed="false">Б · Через секунду</button>
+<button data-report="181" data-sample="189" aria-pressed="false">В · Старый отчёт</button>
+<button data-report="10" data-sample="9" aria-pressed="false">Г · Часы</button>
+</nav>
+<div class="controls">
+<div><div class="row"><label for="report">Возраст отчёта</label><output id="reportAge" for="report">172 с</output></div><input id="report" type="range" min="0" max="240" value="172"><div class="scale"><span>0</span><span>240 с</span></div></div>
+<div><div class="row"><label for="sample">Возраст измерения</label><output id="sampleAge" for="sample">180 с</output></div><input id="sample" type="range" min="0" max="240" value="180"><div class="scale"><span>0</span><span>240 с</span></div></div>
+</div>
+<section class="panel" aria-live="polite" aria-atomic="true" id="answer">
+<div class="row"><h2 id="verdict">Оцениваем свежесть</h2><code id="status">…</code></div>
+<p id="detail">Чтобы пересчитать возраст данных, включите JavaScript в браузере.</p>
+</section>
+<div class="act"><button id="tick">Подождать 1 секунду</button><p id="tip">Сдвинь время чтения. Отчёт и измерение останутся прежними.</p></div>
+<details><summary>Предложить свой пример автору</summary>
+<p>Выставь значения ползунками и скопируй текст. Добавь свой вывод в копию и передай её автору. Файл ничего не отправляет.</p>
+<textarea id="example" aria-label="Текст для автора" spellcheck="false" readonly></textarea>
+<button id="select">Выделить текст</button></details>
+</article>
+<footer><span>Вымышленные данные · Версия 0.1.0</span><span>Работает без сети</span></footer>
+</main>
+<script id="rule">
+function classify(report, sample, limit = 180) {
+  if (!Number.isFinite(limit) || limit < 0) throw new RangeError("Некорректный порог");
+  if (!Number.isFinite(report)) return "invalid-report";
+  if (report < 0) return "future-report";
+  if (report > limit) return "stale-report";
+  if (!Number.isFinite(sample)) return "invalid-sample-time";
+  if (sample < report) return "clock-skew";
+  if (sample > limit) return "stale-samples";
+  return "ok";
+}
+</script>
+<script>
+const el = id => document.getElementById(id);
+const buttons = [...document.querySelectorAll('nav button')];
+const answers = {
+ ok: ["Данные ещё свежие", "У агента есть свежее измерение загрузки. Перед запуском ещё нужно проверить требования задачи и доступную память."],
+ "stale-samples": ["Измерение устарело", "Отчёт ещё свежий, но цифра 8% уже старая. Запроси новое измерение. Делать вывод об отказе машины рано."],
+ "stale-report": ["Отчёт устарел", "Сначала обнови отчёт целиком. По нему нельзя судить о текущем состоянии машины."],
+ "clock-skew": ["Время не сходится", "Измерение якобы сделано позже самого отчёта. Проверь часы и порядок сбора данных."]
+};
+function draw() {
+ const r = +el("report").value, s = +el("sample").value, key = classify(r,s);
+ el("reportAge").value = r + " с"; el("sampleAge").value = s + " с";
+ el("needle").setAttribute("transform","rotate(" + s * 1.5 + " 80 80)");
+ for(const b of buttons) b.setAttribute("aria-pressed",String(r===+b.dataset.report && s===+b.dataset.sample));
+ el("answer").dataset.state = key;
+ el("status").textContent=key;
+ el("verdict").textContent=answers[key][0];
+ el("detail").textContent=answers[key][1];
+ el("example").value = ["Мониторинг · 0.1.0 · вымышленный пример", "Окружение и версия браузера: …", "Возраст отчёта "+r+" с, возраст измерения "+s+" с. Порог 180 с.", "Ожидание: …", "Получилось: "+key, "Почему этот случай важен и что предлагаю изменить: …"].join("\n");
+ const end = Math.max(r,s) >= 240;
+ el("tick").disabled = end;
+ el("tip").textContent = end ? "Достигнут предел шкалы. Выбери другой пример или подвинь ползунок." : "Сдвинь время чтения. Отчёт и измерение останутся прежними.";
+}
+function set(r,s) { el("report").value=r; el("sample").value=s; draw() }
+for(const b of buttons) b.addEventListener("click",()=>set(b.dataset.report,b.dataset.sample));
+for(const id of ["report","sample"]) el(id).addEventListener("input",draw);
+el("tick").addEventListener("click",()=>set(+el("report").value+1,+el("sample").value+1));
+el("select").addEventListener("click",()=>el("example").select());
+draw();
+</script>
+</body>
+</html>
