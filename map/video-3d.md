@@ -9,4 +9,4 @@ x-nsz-root: "wiki/"
 
 # 3D-видео с ИИ
 
-[Открыть практикум Before Handoff](https://github.com/neurosouz-org/3d-video/blob/main/wiki/index.md)
+[Открыть практикум «3D-видео с ИИ»](https://github.com/neurosouz-org/3d-video/blob/main/wiki/index.md)
