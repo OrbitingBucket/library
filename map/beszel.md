@@ -48,11 +48,11 @@ x-nsz-short: "Сигналы Beszel"
 
 ## Как повторить со своим агентом
 
-Инструмент Нейросоюза — [beszel-signal-check, версия 0.2.0](https://github.com/neurosouz-org/plugins/blob/f48d8b46f074b73260ee9e5f47ea1542231e7686/plugins/neurosouz/skills/beszel-signal-check/SKILL.md). Если плагин уже установлен, проверь имя навыка в новом чате. Передай ему только CSV и просьбу ниже. Весь опыт можно провести вручную по таблице.
+Инструмент Нейросоюза — [beszel-signal-check, версия 0.2.0](https://github.com/neurosouz/plugins/blob/f48d8b46f074b73260ee9e5f47ea1542231e7686/plugins/neurosouz/skills/beszel-signal-check/SKILL.md). Если плагин уже установлен, проверь имя навыка в новом чате. Передай ему только CSV и просьбу ниже. Весь опыт можно провести вручную по таблице.
 
 > Используй beszel-signal-check. Состояние службы и питание получены из независимых источников. Что подтверждено в минуту 3 по каждой машине? Когда восстановился каждый сигнал? Что осталось неизвестным? Работай только с приложенной вымышленной таблицей, ничего не запускай и не отправляй.
 
-Для локального расчёта без сети нужен Node.js 22 и [один файл replay.mjs](https://github.com/neurosouz-org/plugins/blob/f48d8b46f074b73260ee9e5f47ea1542231e7686/plugins/neurosouz/skills/beszel-signal-check/scripts/replay.mjs). Если решишь повторить расчёт сам, сохрани этот файл и CSV в одной папке. Проверь содержимое перед запуском. Из этой папки выполни следующую команду.
+Для локального расчёта без сети нужен Node.js 22 и [один файл replay.mjs](https://github.com/neurosouz/plugins/blob/f48d8b46f074b73260ee9e5f47ea1542231e7686/plugins/neurosouz/skills/beszel-signal-check/scripts/replay.mjs). Если решишь повторить расчёт сам, сохрани этот файл и CSV в одной папке. Проверь содержимое перед запуском. Из этой папки выполни следующую команду.
 
 ```sh
 node replay.mjs observations.csv
