@@ -12,4 +12,4 @@
 | service | running — служба запущена, failed — проверка показала отказ |
 | power | on — контроллер сообщает о включённом питании, off — о выключенном |
 
-Проверку службы и сигнал питания для этого учебного случая подготовили отдельно. Адреса машин и доступ к Beszel не нужны. Правила разбора находятся в [версии 0.2.0](https://github.com/neurosouz-org/plugins/blob/f48d8b46f074b73260ee9e5f47ea1542231e7686/plugins/neurosouz/skills/beszel-signal-check/SKILL.md).
+Проверку службы и сигнал питания для этого учебного случая подготовили отдельно. Адреса машин и доступ к Beszel не нужны. Правила разбора находятся в [версии 0.2.0](https://github.com/neurosouz/plugins/blob/f48d8b46f074b73260ee9e5f47ea1542231e7686/plugins/neurosouz/skills/beszel-signal-check/SKILL.md).
