@@ -32,3 +32,7 @@ test("В браузере показаны те же четыре примера
   const cases = [...page.matchAll(/data-report="(\d+)" data-sample="(\d+)"/g)];
   assert.deepEqual(cases.map(([_, r, s]) => [+r, +s]), examples.map(e => e.slice(1,3)));
 });
+
+test("Просроченный отчёт проверяем раньше порядка событий", () => {
+  assert.equal(classify(181, 180), "stale-report");
+});
