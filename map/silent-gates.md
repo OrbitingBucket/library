@@ -39,12 +39,13 @@ echo 'export const n: number = "не число";' > src/a.ts
 echo '{"files":[],"references":[{"path":"./tsconfig.app.json"}]}' > tsconfig.json
 echo '{"compilerOptions":{"strict":true,"noEmit":true,"types":[]},"include":["src"]}' > tsconfig.app.json
 npm init -y > /dev/null && npm install --silent typescript
+npx tsc --version
 npx tsc --noEmit -p tsconfig.json; echo "код: $?"
 npx tsc --noEmit -p tsconfig.app.json; echo "код: $?"
 cd ..
 ```
 
-В файле явная ошибка. Первая проверка возвращает 0, вторая находит `TS2322`.
+Сначала должна появиться версия TypeScript. Если её нет, установка не удалась и дальше сравнивать нечего. В файле явная ошибка. Первая проверка возвращает 0, вторая находит `TS2322`.
 
 ### 3. Хук не запустился и промолчал
 
@@ -80,7 +81,7 @@ node -e 'console.log([].every(r => r.safe))'
 
 ## Границы
 
-Четыре примера выполнены 23 декабря 2026 года на macOS с помощью агента. Версии: TypeScript 7.1.2, Git 2.50.1, Node.js 26.15.1. На Linux и Windows не проверяли. Рассказ о рабочем проекте остаётся опытом автора, по этой странице его не воспроизвести. Как часто такое случается, мы не измеряли.
+Четыре примера выполнены 23 декабря 2026 года на macOS с помощью агента. Версии: TypeScript 7.1.2, Git 2.50.1, Node.js 26.15.1. На Linux примеры [повторил другой участник](silent-gates-linux.md), на Windows не проверяли. Рассказ о рабочем проекте остаётся опытом автора, по этой странице его не воспроизвести. Как часто такое случается, мы не измеряли.
 
 **Что вернули.** [На Linux совпали все четыре случая](silent-gates-linux.md). Другой участник добавил [ещё три молчаливые проверки](silent-gates-more.md).
 
